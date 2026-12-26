@@ -2,7 +2,7 @@
 
 A companion repository for [KIS Agentic Epic Delivery](https://github.com/gbaudrit/template-kis-agentic-epic-delivery). Observe humans and coding agents coordinate real software delivery by assembling progressively more complex SVG figures.
 
-**Keep It Simple:** use the smallest useful delivery structure. Every visible piece is a real, independently qualifiable Feature; the common architecture and actual delivery gates remain essential. The demonstration is about the engineering process, not a puzzle game.
+**Keep It Simple:** use the smallest useful delivery structure. Every visible subsystem is a real, independently qualifiable Feature, composed of one or more unitary SVG contributions; the common architecture and actual delivery gates remain essential. The demonstration is about the engineering process, not a puzzle game.
 
 ## Challenges
 
@@ -12,6 +12,7 @@ A companion repository for [KIS Agentic Epic Delivery](https://github.com/gbaudr
 | 2 | [Rocket](challenges/02-rocket/BRIEF.md) | Alignment, symmetry and layering |
 | 3 | [Robot](challenges/03-robot/BRIEF.md) | Articulated-looking static subassemblies and interfaces |
 | 4 | [Castle](challenges/04-castle/BRIEF.md) | Multiple independently delivered structures and integration dependencies |
+| 5 | [Orbital Research Station](challenges/05-orbital-station/BRIEF.md) | Ten modular Features, multiple Tasks per Feature, cross-Feature handoffs and parallel delegation |
 
 Read the [shared challenge requirements](challenges/README.md) with the selected brief. The target PNGs are original illustrative references, not implementation assets.
 
