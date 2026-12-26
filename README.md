@@ -17,3 +17,7 @@ The product is not yet implemented. No issue status, test run, review result or 
 Merge this bootstrap branch, verify the [GitHub configuration](docs/github-configuration.md), and check the native issue types and statuses before creating work. Follow [AGENTS.md](AGENTS.md) and the versioned forms. No release milestone is needed until a real release is planned.
 
 The initial plan, technology choices and delivery branch must be approved by the maintainer. The expected hierarchy in the walkthrough is an illustrative candidate, not an already created set of GitHub issues or a mandatory implementation design.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

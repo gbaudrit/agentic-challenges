@@ -25,5 +25,5 @@ Inspect the existing implementation and constraints first. Make bounded changes,
 
 ## Demo-specific scope
 
-This repository demonstrates the workflow on the proposed Bookmark collections application. Read `demo/product-brief.md` before creating the Epic. The product brief is a proposal, not proof that implementation exists or that the maintainer approved a stack, architecture, milestone or integration branch. Start by framing the root Epic and obtaining explicit approval for architecture and planning. Use real issues, actual commits and real review results for the demonstration; no manufactured bugs, acceptance, timestamps or completion evidence. Do not copy issues or product code from Agentstration.
+This repository demonstrates the workflow on the proposed Bookmark collections application. Read `demo/product-brief.md` before creating the Epic. The product brief is a proposal, not proof that implementation exists or that the maintainer approved a stack, architecture, milestone or integration branch. Start by framing the root Epic and obtaining explicit approval for architecture and planning. Use real issues, actual commits and real review results for the demonstration; no manufactured bugs, acceptance, timestamps or completion evidence. Do not import issues or product code from another project.
 
