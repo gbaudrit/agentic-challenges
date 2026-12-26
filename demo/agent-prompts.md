@@ -1,11 +1,11 @@
 # Agent handoff prompts
 
-Use the same repository-wide policy for every agent. Replace bracketed placeholders with real issue numbers, revisions and target branches after planning. The prompts do not authorize actions beyond the maintainer's explicit scope.
+Use the same repository-wide policy for every agent. Open `AGENTS.md` and `.agentic/epic-delivery/INSTRUCTIONS.md` with its required references explicitly in each session. Replace bracketed placeholders with real issue numbers, revisions and target branches after planning. The prompts do not authorize actions beyond the maintainer's explicit scope.
 
 ## Planning agent (first)
 
 ```text
-Read AGENTS.md, the mandatory referenced policies and demo/product-brief.md.
+Read AGENTS.md, .agentic/epic-delivery/INSTRUCTIONS.md, its mandatory references and demo/product-brief.md.
 Do not start implementation. Inspect the repository and existing issues.
 Create or reuse one native root Epic, Bookmark collections, and its mandatory
 architecture/planning Stage, integration preparation Stage and direct delivery
