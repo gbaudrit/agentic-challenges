@@ -1,6 +1,6 @@
-# Agentic Epic Delivery — demonstration
+# KIS Agentic — Epic Delivery demo
 
-A live companion repository for [template-agentic-epic-delivery](https://github.com/gbaudrit/template-agentic-epic-delivery). The goal is to demonstrate how humans and agents coordinate real software delivery through native GitHub issues, independent review and verified integration.
+A live companion repository for [template-kis-agentic-epic-delivery](https://github.com/gbaudrit/template-kis-agentic-epic-delivery). The goal is to demonstrate how humans and agents coordinate real software delivery through native GitHub issues, independent review and verified integration. **Keep It Simple (KIS)** means using only the structure and coordination justified by the delivery scope while preserving required review and evidence.
 
 ## Demonstration: Bookmark collections
 
