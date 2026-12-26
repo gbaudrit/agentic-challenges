@@ -2,7 +2,7 @@
 
 A companion repository for [KIS Agentic Epic Delivery](https://github.com/gbaudrit/template-kis-agentic-epic-delivery). Observe humans and coding agents coordinate real software delivery by assembling progressively more complex SVG figures.
 
-**Keep It Simple:** use the smallest useful delivery structure. Every visible subsystem is a real, independently qualifiable Feature, composed of one or more unitary SVG contributions; the common architecture and actual delivery gates remain essential. The demonstration is about the engineering process, not a puzzle game. The connected figure grows from one structural seed: each new visual contribution attaches directly to a piece already assembled, while independent ready branches may progress in parallel.
+**Keep It Simple:** use the smallest useful delivery structure. Every visible subsystem is a real, independently qualifiable Feature, composed of one or more unitary SVG contributions; the common architecture and actual delivery gates remain essential. The demonstration is about the engineering process, not a puzzle game. The connected figure grows from one structural seed: each new visual contribution attaches directly to a piece already assembled, while independent ready branches progress in parallel. Each visual Task has its own SVG, producing branch and dedicated implementation PR; the shared requirements define auditable execution and visual constraints.
 
 ## Challenges
 
