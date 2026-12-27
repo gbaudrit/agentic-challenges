@@ -1,0 +1,44 @@
+name: Release challenge archives
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Create challenge ZIPs
+        shell: bash
+        env:
+          ARCHIVE_DIR: ${{ runner.temp }}/challenge-archives
+        run: |
+          shopt -s nullglob
+          challenge_directories=(challenges/*/)
+          if (( ${#challenge_directories[@]} == 0 )); then
+            echo 'No challenge directories found.' >&2
+            exit 1
+          fi
+
+          mkdir -p "$ARCHIVE_DIR"
+          for directory in "${challenge_directories[@]}"; do
+            directory=${directory%/}
+            git archive --format=zip --output="$ARCHIVE_DIR/${directory##*/}.zip" "HEAD:$directory"
+          done
+      - name: Publish challenge ZIPs
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
+        with:
+          files: ${{ runner.temp }}/challenge-archives/*.zip
+          fail_on_unmatched_files: true
+          overwrite_files: false
+          generate_release_notes: true
