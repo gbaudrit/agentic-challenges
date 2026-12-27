@@ -13,20 +13,18 @@ Act as the Epic owner for the selected challenge in the current execution reposi
 
 ## Mandatory planning deliverable: Live Viewer manifest
 
-Produce the actual manifest as a versioned UTF-8 JSON file at the root of the execution repository (for example, `house-puzzle.json` for House, `rocket-puzzle.json` for Rocket). Use the challenge's identifier in the filename and record its path in the architecture and planning Stage. This is a required deliverable of that Stage, not a task deferred to implementation or the Live Viewer. Generate it once the architecture, piece ownership, coordinate system and branch plan are established; reconcile it with the maintainer-approved plan before implementation starts. Commit it to the agreed planning/delivery branch so it can be used to configure the viewer. Do not merge without authorization.
+Produce the actual manifest as a versioned UTF-8 JSON file at the root of the execution repository (for example, `orbital-station-puzzle.json` or `green-modular-campus-puzzle.json`). Use the challenge's identifier in the filename and record its path in the architecture and planning Stage. This is a required deliverable of that Stage, not a task deferred to implementation or the Live Viewer. Generate it once the architecture, piece ownership, coordinate system and branch plan are established; reconcile it with the maintainer-approved plan before implementation starts. Commit it to the agreed planning/delivery branch so it can be used to configure the viewer. Do not merge without authorization.
 
-The Live Viewer expects exactly this JSON structure (illustrative House example; use the actual approved plan rather than copying the example's branch names or coordinates blindly):
+The Live Viewer expects exactly this JSON structure (neutral illustrative schema example only; do not copy this example as the challenge's architecture, piece inventory, branches, coordinates or execution order):
 
 ```json
 {
-  "name": "House Puzzle",
+  "name": "Example Composition",
   "viewBox": "0 0 400 320",
-  "integrationRef": "refs/heads/integration/house-puzzle",
+  "integrationRef": "refs/heads/integration/example-puzzle",
   "pieces": [
-    { "id": "walls", "name": "Walls", "branch": "task/walls", "path": "src/pieces/walls.svg", "layer": 0 },
-    { "id": "roof", "name": "Roof", "branch": "task/roof", "path": "src/pieces/roof.svg", "layer": 1 },
-    { "id": "door", "name": "Door", "branch": "task/door", "path": "src/pieces/door.svg", "layer": 2 },
-    { "id": "window", "name": "Window", "branch": "task/window", "path": "src/pieces/window.svg", "layer": 3 }
+    { "id": "component-a", "name": "Component A", "branch": "task/component-a", "path": "src/pieces/component-a.svg", "layer": 0 },
+    { "id": "component-b", "name": "Component B", "branch": "task/component-b", "path": "src/pieces/component-b.svg", "layer": 1 }
   ]
 }
 ```

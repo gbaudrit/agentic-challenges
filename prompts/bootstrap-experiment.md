@@ -6,7 +6,7 @@ You are responsible for preparing the execution repository for a KIS Agentic Epi
 
 - Execution repository: the current repository (confirm its exact owner/name and default branch).
 - Challenge catalog: `gbaudrit/demo-kis-agentic-epic-delivery`, branch `feat/demo-bootstrap`. Use a maintainer-specified commit when supplied; otherwise resolve that branch to an exact commit before copying.
-- Challenge: `01-house` by default; replace with `02-rocket`, `03-robot`, `04-castle` or `05-orbital-station` for another experiment.
+- Challenge: explicitly select `05-orbital-station` (Orbital Research Station) or `06-green-modular-campus` (Green Modular Campus). Confirm the selection if it is not supplied; do not silently select a challenge.
 - Workflow template: `gbaudrit/template-kis-agentic-epic-delivery`, provisional branch `feat/agentic-epic-delivery`, commit `617f63f5ad8958346e01a6bd1875775133024047`. Use a different revision only if explicitly specified by the maintainer.
 
 ## Work

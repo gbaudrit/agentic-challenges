@@ -1,4 +1,4 @@
-# Level 5 — Orbital Research Station
+# Orbital Research Station
 
 Build a detailed, original, front-facing modular orbital research station as a static SVG web application. This advanced challenge deliberately exercises a multi-agent Epic: multiple independently qualifiable Features, multiple meaningful implementation Tasks within each Feature, real geometric handoffs, independent reviews and progressive integration.
 
