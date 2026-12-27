@@ -1,26 +1,19 @@
-# KIS Agentic — Epic Delivery challenges
+# Agentic Challenges
 
-A companion repository for [KIS Agentic Epic Delivery](https://github.com/gbaudrit/template-kis-agentic-epic-delivery). Observe humans and coding agents coordinate real software delivery by assembling complex connected SVG figures.
+A collection of visual construction challenges for experimenting with and comparing different agentic approaches.
 
-**Keep It Simple:** use the smallest useful delivery structure. Every visible subsystem is a real, independently qualifiable Feature, composed of one or more unitary SVG contributions; the common architecture and actual delivery gates remain essential. The demonstration is about the engineering process, not a puzzle game. The connected figure grows from one structural seed: each new visual contribution attaches directly to a piece already assembled, while independent ready branches progress in parallel. Each visual Task has its own SVG, producing branch and dedicated implementation PR; the shared requirements define auditable execution and visual constraints.
+Each challenge provides a subject, an illustrative target image, the expected visual elements and acceptance criteria. The challenges describe **what to achieve**, not how to achieve it. The choice of tools, models, technology, orchestration, development methodology and delivery process belongs to the individual experiment.
 
 ## Challenges
 
-| Challenge | Main coordination difficulty |
-| --- | --- |
-| [Orbital Research Station](challenges/05-orbital-station/BRIEF.md) | Connected modular subsystems, cross-Feature handoffs and parallel delegation |
-| [Green Modular Campus](challenges/06-green-modular-campus/BRIEF.md) | Interconnected architectural volumes, multiple supporting interfaces, layered construction and extensive parallel delivery |
+| # | Challenge | Subject |
+| --- | --- | --- |
+| 01 | [Orbital Research Station](challenges/01-orbital-station/BRIEF.md) | An interconnected modular orbital station with scientific, habitation, docking and engineering subsystems. |
+| 02 | [Green Modular Campus](challenges/02-green-modular-campus/BRIEF.md) | A futuristic ecological architectural complex with terraced buildings, elevated connections, vegetation and technical systems. |
 
-Read the [shared challenge requirements](challenges/README.md) with the selected brief. The target PNGs are original illustrative references, not implementation assets.
+Each challenge contains a `BRIEF.md` and a `target.png`. Read the selected brief and use its image as a visual reference. The reference communicates the expected composition rather than requiring pixel-perfect reproduction.
 
-## Run an experiment
-
-1. Create a separate, empty or MIT-initialized repository per challenge and agent environment (e.g. `demo-kis-agentic-green-modular-campus-codex`).
-2. Follow [experiment setup](docs/experiment-setup.md), using the explicit template revision until the template is approved.
-3. Give the agent the [bootstrap prompt](prompts/bootstrap-experiment.md). Then use the [reusable prompts](prompts/README.md) to plan, execute, review and deliver.
-4. Observe actual worktree changes and integrated results with a separate read-only live viewer, when available. Do not make the viewer a dependency of the application.
-
-This repository contains the challenge definitions and reusable prompts, not the Epic Delivery policy, its GitHub forms, a completed application, or synthetic progress. All authoritative workflow files are obtained directly from the selected template revision. No release milestone is necessary solely to run a challenge.
+This catalog does not prescribe an implementation, execution protocol, agent environment or workflow.
 
 ## License
 
